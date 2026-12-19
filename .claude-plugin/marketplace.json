@@ -1,0 +1,14 @@
+{
+"name": "my-marketplace",
+"description": "나만의 테스트 마켓플레이스",
+"owner": {
+"name": "Jinku"
+},
+"plugins": [
+{
+  "name": "hello-plugin",
+  "source": "./plugins/hello-plugin",
+  "description": "처음 만들어보는 인사 플러그인"
+}
+]
+}
